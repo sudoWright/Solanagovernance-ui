@@ -115,7 +115,7 @@
     "@urql/exchange-persisted-fetch": "2.0.0",
     "@urql/exchange-request-policy": "1.0.0",
     "arweave": "1.11.4",
-    "axios": "0.26.1",
+    "axios": "0.32.0",
     "bignumber.js": "9.0.2",
     "borsh": "0.7.0",
     "buffer-layout": "1.2.2",
